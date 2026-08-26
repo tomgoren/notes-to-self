@@ -3,9 +3,9 @@ title = "About"
 +++
 
 I’m an infrastructure-focused software engineer based in Portland,
-currently working on cloud infrastructure at Gusto.
+currently working on core infrastructure at Retool.
 Over the last 15+ years I’ve worked across DevOps, SRE,
-and platform engineering roles at companies including Stytch,
+and platform engineering roles at companies including Gusto, Stytch,
 Wistia, and ClassPass,
 mostly building and operating reliable systems with Go, Kubernetes, and AWS.
 I care about practical tooling, resilient operations,
